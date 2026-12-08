@@ -47,8 +47,8 @@ Published engineering & SEO guides at **[Pristren](https://pristren.com/authors/
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,postgres,prisma,mongodb,react,nextjs,tailwind,git,github,docker,vercel,postman,figma&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,nodejs,express,postgres,prisma,mongodb,react,nextjs,tailwind,git,github,docker,vercel,postman,figma&perline=8&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cexpress%2Cpostgres%2Cprisma%2Cmongodb%2Creact%2Cnextjs%2Ctailwind%2Cgit%2Cgithub%2Cdocker%2Cvercel%2Cpostman%2Cfigma&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cexpress%2Cpostgres%2Cprisma%2Cmongodb%2Creact%2Cnextjs%2Ctailwind%2Cgit%2Cgithub%2Cdocker%2Cvercel%2Cpostman%2Cfigma&perline=8&theme=light" />
     <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,postgres,prisma,mongodb,react,nextjs,tailwind,git,github,docker,vercel,postman,figma&perline=8&theme=dark" alt="TypeScript, JavaScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, React, Next.js, Tailwind CSS, Git, GitHub, Docker, Vercel, Postman, Figma" />
   </picture>
 </p>
